@@ -1,0 +1,10 @@
+[server]
+port = 8502
+maxUploadSize = 4096
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"

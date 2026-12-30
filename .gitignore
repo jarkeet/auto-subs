@@ -1,0 +1,47 @@
+# Secrets & local config (API keys — NEVER commit)
+.env
+.env.*
+!.env.example
+web_config.yaml
+web_config*.yaml
+web_config*.yml
+!.streamlit/config.toml
+.streamlit/secrets.toml
+secrets.toml
+secrets.yaml
+secrets.yml
+secrets.json
+credentials*.json
+*.key
+*.pem
+*.p12
+
+# Python / virtualenvs / caches / build artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Local media, outputs, binaries & logs
+output/
+downloads/
+input/
+bin/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.log
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
